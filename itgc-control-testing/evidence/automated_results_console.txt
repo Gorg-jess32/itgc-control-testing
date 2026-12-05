@@ -1,0 +1,7 @@
+AC-01  FAIL  PASS if Lynis reports 0 SSH findings
+       9 SSH finding(s): SSH-7408: AllowTcpForwarding (set YES to NO); SSH-7408: ClientAliveCountMax (set 3 to 2); SSH-7408: LogLevel (set INFO to VERBOSE); SSH-7408: MaxAuthTries (set 6 to 3); SSH-7408: MaxSessions (set 10 to 2); SSH-7408: Port (set 22 to ); SSH-7408: TCPKeepAlive (set YES to NO); SSH-7408: X11Forwarding (set YES to NO); SSH-7408: AllowAgentForwarding (set YES to NO)
+VM-01  FAIL  PASS if hardening index >= 60
+       Hardening index 59 (threshold 60)
+
+Results saved to evidence/automated_results.csv
+Evidence SHA-256: fffa074d2b4077698f5d5e93798fb05ae8084932edc64d1c2a716a7c1ba1223f

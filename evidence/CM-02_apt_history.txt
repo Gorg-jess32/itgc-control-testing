@@ -1,0 +1,17 @@
+Collected: Sat Dec  5 05:29:14 UTC 2026
+Start-Date: 2026-11-27  05:20:24
+Commandline: apt-get install -qqy grub-pc shim-signed
+Start-Date: 2026-11-27  05:23:04
+Commandline: apt-get remove --purge --assume-yes ^linux-.* linux-base+
+Start-Date: 2026-11-27  05:23:14
+Commandline: apt-get install --assume-yes linux-aws
+Start-Date: 2026-11-27  05:23:48
+Commandline: apt-get autoremove --purge --assume-yes
+Start-Date: 2026-11-27  05:23:52
+Commandline: apt-get install --assume-yes ec2-instance-connect
+Start-Date: 2026-11-27  05:23:55
+Commandline: apt-get install --assume-yes ec2-hibinit-agent
+Start-Date: 2026-11-27  05:24:42
+Commandline: apt-get -y install irqbalance
+Start-Date: 2026-12-05  04:38:35
+Commandline: apt install -y lynis
